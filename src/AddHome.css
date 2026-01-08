@@ -1,0 +1,18 @@
+.button-left {
+  width: 1000px;
+  height: 1000px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background-color: #f0f0f0;
+  border: none;
+  padding: 100px;
+  font-size: large;
+}
+
+.fa-circle-left {
+  font-size: 10 0px !important; /* increases icon size */
+  color: black;               /* optional */
+}
+

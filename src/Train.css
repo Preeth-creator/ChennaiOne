@@ -1,0 +1,128 @@
+/* Background Overlay */
+.train-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center; /* 🔥 CENTERED */
+  z-index: 999;
+}
+
+/* Background Image */
+.train-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Train Sheet */
+.train-sheet {
+  width: 50%;
+  background:linear-gradient(blue,silver);
+  border-radius: 25px;
+  padding: 30px 22px 50px;
+  position: relative;
+  animation: slideUp 0.35s ease;
+}
+
+/* Notch */
+.train-notch {
+  width: 80px;
+  height: 12px;
+  background: white;
+  border-radius: 0 0 20px 20px;
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Title */
+.train-title {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* Fields */
+.train-field {
+  margin-bottom: 20px;
+}
+
+.train-label {
+  font-size: 14px;
+  color: #666;
+  margin-left: 4px;
+}
+
+.train-input-box {
+  background: white;
+  padding: 15px 20px;
+  border-radius: 18px;
+  margin-top: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.train-input-text {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.train-input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+  background: transparent;
+}
+
+.train-edit-icon {
+  cursor: pointer;
+  color: #555;
+  font-size: 20px;
+}
+
+.train-down-arrow {
+  text-align: center;
+  font-size: 22px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* Recent list */
+.recent-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 6px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  color: red;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  color: darkred;
+}
+
+/* Animation */
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}

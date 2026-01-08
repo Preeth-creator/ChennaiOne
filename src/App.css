@@ -1,0 +1,416 @@
+.App{
+  width: 1000px;
+  height: 2000px;
+  background:linear-gradient(rgb(254, 140, 172) 50px,rgb(154, 12, 154));
+  margin-left: 270px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  
+}
+
+
+.journey-btn {
+  height: 60px;
+  width:800px;
+  margin-left: 100px; 
+  margin-top: 10px;
+  background:linear-gradient(silver,blue);
+  border: none;
+  border-radius: 40px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: flex-start;
+  padding-left: 80px;
+  cursor: pointer;
+  font-size :30px;
+  margin-top: 20px;
+  
+} 
+
+.journey-btn:hover {
+  opacity: 0.9; 
+}
+
+.line1 {
+  font-size: 25px;
+  margin: 0;
+}
+
+.line2 {
+  font-size: 30px;
+  margin: 0;
+  margin-top: 5px;
+}
+
+.back{
+  height: 150px;
+  width: 1300px;
+  margin-left: 60px;
+  margin-top: 10px;
+  background-color:white;
+  border: none;
+  border-radius: 40px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding-left: 50px;
+  cursor: pointer;
+  box-shadow: 100px;
+  margin-top: 40px;
+}
+
+.transport-box {
+  display: flex;
+  justify-content: space-around;
+  padding: 25px;
+  border-radius: 30px;
+  background:linear-gradient(pink,yellow);
+  width: 80%;
+  margin: 20px auto;
+  margin-top: 30px;
+}
+  
+.transport-item {
+  text-align: center;
+  font-family: sans-serif;
+}
+
+.transport-item p {
+  margin-top: 12px;
+  font-size: 18px;
+  color: #555;
+  font-weight: 600;
+}
+
+.circle {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.circle i {
+  font-size: 38px;
+  color: #2E2E2E;
+}
+
+/* Colors */
+.yellow { background:#007bff; }
+.green  { background:tomato; }
+.blue   { background:turquoise; }
+.gray   { background:slategray; }
+
+.gray i { color: white !important; }
+
+
+.bus{
+  height: 60px;
+  width: 60px;
+  border-radius: 60%;
+  border: 0px;
+
+}
+
+.train{
+  height: 60px;
+  width: 60px;
+  border-radius: 60%;
+  border: 0px;
+}
+
+.metro{
+  height: 60px;
+  width: 60px;
+  border-radius: 60%;
+  border: 0px;
+}
+
+.search{
+  height: 60px;
+  width: 60px;
+  border-radius: 60%;   
+  border: 0px;
+  background-color: #2E2E2E;
+}
+
+.fav{
+  color:white;
+  margin-left: 60px;
+  margin-top: 30px;
+}
+
+.buttons{
+  margin-right: 100px;
+}
+
+/* App.css */
+/* --- Carousel Container --- */
+#adCarousel {
+  width: 100%;
+  max-width: 500px;
+  margin: 80px auto;
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 0px;
+}
+
+/* --- Card Style --- */
+
+/* --- Image Style --- */
+.ad-card img {
+  width: 100%;
+  height: 100%;
+}
+
+/* --- Indicators (dots) --- */
+.carousel-indicators {
+  bottom: -35px;
+}
+
+.carousel-indicators [data-bs-target] {
+  width: 10px;
+  height: 10px;
+  background-color: #666;
+  border-radius: 50%;
+  opacity: 0.6;
+}
+
+.carousel-indicators .active {
+  background-color: #000;
+  opacity: 1;
+}
+
+/* --- Hide prev/next buttons --- */
+.carousel-control-prev,
+.carousel-control-next {
+  display: none;
+}
+
+
+.explore-buttons{
+  color:white;
+  margin-left: 90px;
+  margin-top: 30px;
+}
+.explore-heading{
+  color:white;
+  margin-left: 60px;
+  margin-top: 80px;
+}
+
+/** slide **/
+
+
+
+/* Favorites buttons */
+.fav-btn {
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  margin: 8px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+  margin-left: 100px;
+}
+
+.fav-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  background: linear-gradient(135deg, #2575fc 0%, #6a11cb 100%);
+}
+
+.fav-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Heading */
+.explore-heading {
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: white;
+}
+
+/* Container for buttons */
+.explore-buttons {
+  display: flex;               /* Arrange buttons in a row */
+  justify-content: flex-start; /* Align left, can use center or flex-end */
+  gap: 12px;                   /* Space between buttons */
+  flex-wrap: wrap;             /* Wrap to next line on small screens */
+}
+
+/* Buttons */
+.explore-btn {
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(70, 70, 70, 0.2);
+  transition: all 0.3s ease;
+}
+
+.explore-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  background: linear-gradient(135deg, #2575fc 0%, #6a11cb 100%);
+}
+
+.explore-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.images{
+  margin-left: 200px;
+  margin: 100px;
+}
+
+.navbar-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  background-color: #f0f0f0;
+  padding: 10px 0;
+}
+
+.mini-box {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  background-color: #007bff; /* Blue background */
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.mini-item {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  background-color: rgba(255,255,255,0.2);
+  padding: 5px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.mini-item:hover {
+  background-color: rgba(243, 238, 238, 0.4);
+}
+
+.mini-icon {
+  color: white;
+  font-size: 16px;
+}
+
+.otp-box {
+  width: 25px;
+  height: 25px;
+  margin: 0 2px;
+  text-align: center;
+  border-radius: 4px;
+  border: none;
+  background-color: white;
+}
+
+.navbar-buttons {
+  display: flex;
+
+}
+
+.nav-btn {
+  background-color: #f7f0f0; /* gray buttons */
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+
+}
+
+.nav-btn:hover {
+  background-color: #efefef;
+}
+
+/* Sticky bottom navbar */
+.navbar-container {
+  position: fixed;      /* Stick to viewport */
+  bottom: 0;            /* At the bottom */
+  left: 0;
+  width: 100%;          /* Full width */
+  background-color: #ffffff; /* Navbar background */
+  display: flex;
+  justify-content: center;    /* Center buttons horizontally */
+  padding:10px;
+  /* Slight shadow on top */
+  z-index: 1000;        /* Make sure it stays above other content */
+}
+
+/* Navbar buttons */
+.navbar-buttons {
+  display: flex;
+  gap: 20px;           /* Space between buttons */
+}
+
+.nav-btn {
+  background:linear-gradient(135deg, #2575fc 0%, #6a11cb 100%); /* Gray buttons */
+  border: none;
+  padding: 8px 30px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  color: white;
+}
+
+.nav-btn:hover {
+  background-color: #ece8e8;  /* Slightly darker on hover */
+}
+
+
+/* NEXT PAGE BUTTON */
+.next-btn {
+  font-size: 22px;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: #ff0000;
+  color: #fff;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+  position: absolute;
+  right: 30px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+}
+
+/* MOBILE VIEW — BIGGER BUTTON */
+@media (max-width: 768px) {
+  .next-btn {
+    font-size: 32px;
+    width: 65px;
+    height: 65px;
+    right: 20px;
+  }
+}

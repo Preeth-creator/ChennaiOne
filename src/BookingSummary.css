@@ -1,0 +1,147 @@
+/* Sticky bottom navbar */
+.navbar-container {
+  position: fixed;      /* Stick to viewport */
+  bottom: 0;            /* At the bottom */
+  left: 0;
+  width: 100%;          /* Full width */
+  background-color: #ffffff; /* Navbar background */
+  display: flex;
+  justify-content: center;    /* Center buttons horizontally */
+  padding:10px;
+  /* Slight shadow on top */
+  z-index: 1000;        /* Make sure it stays above other content */
+}
+
+/* Navbar buttons */
+.navbar-buttons {
+  display: flex;
+  gap: 20px;           /* Space between buttons */
+}
+
+.nav-btn {
+  background:linear-gradient(135deg, #2575fc 0%, #6a11cb 100%); /* Gray buttons */
+  border: none;
+  padding: 8px 30px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  color: white;
+}
+
+.nav-btn:hover {
+  background-color: #ece8e8;  /* Slightly darker on hover */
+}
+
+.booking-summary {
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6fb;
+  min-height: 100vh;
+}
+
+.booking-summary h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.booking-summary h3 {
+  margin: 25px 0 15px;
+  color: #444;
+}
+
+/* Summary box */
+.summary-box {
+  display: flex;
+  gap: 15px;
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+  color: #fff;
+  padding: 20px;
+  border-radius: 14px;
+  justify-content: space-between;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.summary-box div {
+  flex: 1;
+  text-align: center;
+}
+
+.summary-box span {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.summary-box strong {
+  display: block;
+  font-size: 26px;
+  margin-top: 6px;
+}
+
+/* Booking list */
+.booking-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 15px;
+}
+
+.booking-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.booking-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.booking-card p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.booking-card strong {
+  color: #000;
+}
+
+/* No data text */
+.no-data {
+  text-align: center;
+  color: #777;
+  font-style: italic;
+  margin-top: 20px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .summary-box {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .summary-box strong {
+    font-size: 22px;
+  }
+}
+
+.delete-btn {
+  margin-top: 10px;
+  padding: 6px 12px;
+  background: #ff4d4f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.delete-btn:hover {
+  background: #d9363e;
+}

@@ -1,0 +1,140 @@
+/* Wrapper for mobile centered layout */
+.mobile-wrapper {
+  max-width: 420px;
+  margin: 0 auto;
+  background: #f7f8fa;
+  min-height: 100vh;
+  padding: 15px;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.safety-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.safety-header i {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.safety-header h2 {
+  flex: 1;
+  text-align: center;
+  font-size: 22px;
+  margin-right: 25px;
+}
+
+/* Banner Card */
+.safety-card {
+  background: white;
+  padding: 15px;
+  border-radius: 18px;
+  margin-top: 20px;
+}
+
+.safety-banner {
+  width: 100%;
+  border-radius: 16px;
+}
+
+.safety-card h3 {
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+.safety-card p {
+  color: #555;
+  margin-top: 5px;
+}
+
+/* Section Header */
+.section-header {
+  margin-top: 25px;
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 2px;
+}
+
+.section-header .progress {
+  color: gray;
+}
+
+/* Menu List */
+.menu-list {
+  margin-top: 10px;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  background: white;
+  padding: 14px;
+  border-radius: 18px;
+  margin-bottom: 12px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+.icon-box {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 12px;
+  font-size: 22px;
+}
+
+.icon-box.blue {
+  background: #e7f0ff;
+  color: #1b73ff;
+}
+
+.menu-text h4 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.menu-text p {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: #777;
+}
+
+.menu-item i.bi-chevron-right {
+  margin-left: auto;
+  color: #999;
+}
+
+/* More Safety measures */
+.more-safety {
+  margin-top: 25px;
+  font-size: 18px;
+}
+
+.info-box {
+  background: white;
+  padding: 15px;
+  border-radius: 18px;
+  margin-top: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.info-box p {
+  margin-top: 5px;
+  color: #666;
+}
+
+/* Mobile view adjustments */
+@media (max-width: 480px) {
+  .mobile-wrapper {
+    padding: 10px;
+  }
+
+  .menu-item {
+    padding: 12px;
+  }
+}

@@ -1,0 +1,88 @@
+/* Main container centered like mobile */
+.help-container {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 18px;
+  background: #f5f6fa;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.help-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.back-btn {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.help-header h2 {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* Section Title */
+.topics-title {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+/* Card box */
+.topics-card {
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+  padding: 5px 0;
+}
+
+/* Rows */
+.topic-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 20px;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 16px;
+}
+
+.topic-item:last-child {
+  border-bottom: none;
+}
+
+/* Info Black Circle */
+.info-icon {
+  width: 26px;
+  height: 26px;
+  background: black;
+  color: white;
+  border-radius: 50%;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 15px;
+  margin-right: 12px;
+}
+
+/* Arrow */
+.arrow {
+  font-size: 18px;
+  color: #777;
+}
+
+/* Delete row */
+.delete-item {
+  display: flex;
+  align-items: center;
+}
+
+.delete-icon {
+  font-size: 20px;
+  margin-right: 12px;
+  color: black;
+}

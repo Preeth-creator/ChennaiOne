@@ -1,0 +1,80 @@
+.services-container {
+  padding: 20px;
+  background: #f4f6fa;
+}
+
+/* Top Card */
+.top-card1 {
+  width: 800px;
+  height: 300px;
+  background: white;
+  padding: 18px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  margin-left: 350px;
+}
+
+.para{
+  margin-left: 510px;
+  font-size: 40px;
+}
+
+.para2{
+  color: gray;
+  font-weight:bold;
+  font-size: 30px;
+  margin-left: 370px;
+}
+
+.button{
+  background: linear-gradient(135deg, #2575fc 0%, #6a11cb 100%);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  margin: 8px;
+  border-radius: 12px;
+  font-size: 30px;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+  margin-top: 150px;
+  height: 70px;
+  width: 750px;
+}
+
+.word{
+  font-size: 20px;
+  font-weight:bolder;
+  margin-left: 10px;
+}
+
+.box1{
+  background-color:rgba(248, 245, 42, 0.813);
+  width: 250px;
+  height: 50px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  margin-bottom: 100px;
+}
+
+.top-card2 {
+  width: 800px;
+  height: 150px;
+  background: white;
+  padding: 18px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  margin-left: 350px;
+}
+
+.clock{
+  margin-left: 50px;
+  padding: 12px;
+  font-weight:  500;
+}
+
+.card{
+  width: 500px;
+  height: 200px;
+}

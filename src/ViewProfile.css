@@ -1,0 +1,150 @@
+.vp-container {
+  max-width: 900px;
+  margin: 25px auto;
+  padding: 20px;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.vp-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.vp-header h2 {
+  font-size: 20px;
+  font-weight: 700;
+  flex: 1;
+  text-align: center;
+}
+
+.vp-back {
+  width: 45px;
+  height: 40px;
+  border-radius: 10px;
+  font-size: 18px;
+  border: none;
+  background: #eee;
+  cursor: pointer;
+}
+
+.vp-edit {
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  color: #fff;
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  box-shadow: 0 6px 18px rgba(37,117,252,0.22);
+}
+
+.vp-main {
+  display: flex;
+  gap: 28px;
+  margin-top: 20px;
+}
+
+.vp-img-section {
+  width: 160px;
+}
+
+.vp-img-circle {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: #eee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.vp-img-icon {
+  font-size: 56px;
+  opacity: 0.6;
+}
+
+.vp-img-preview {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vp-img-edit-btn {
+  position: absolute;
+  bottom: 10px;
+  background: rgba(0,0,0,0.65);
+  padding: 6px 10px;
+  border-radius: 20px;
+  color: #fff;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.vp-img-edit-btn input {
+  display: none;
+}
+
+.vp-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.vp-row {
+  background: #f8f9ff;
+  padding: 12px 14px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.vp-label {
+  font-weight: 600;
+  color: #333;
+}
+
+.vp-value {
+  color: #555;
+}
+
+.vp-input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+  margin-left: 15px;
+}
+
+@media (max-width: 768px) {
+  .vp-main {
+    flex-direction: column;
+    align-items: center;
+  }
+  .vp-img-circle {
+    width: 130px;
+    height: 130px;
+  }
+  .vp-edit {
+    width: 100%;
+  }
+  .vp-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .vp-value {
+    margin-top: 6px;
+  }
+  .vp-input {
+    margin-top: 6px;
+    width: 100%;
+  }
+}

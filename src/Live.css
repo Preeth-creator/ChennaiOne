@@ -1,0 +1,40 @@
+
+.road{
+  width: 790px;
+  height: 550px;
+  margin-left: 5px;
+}
+
+.journey {
+  height: 60px;
+  width: 750px;
+  margin-left: 60px;
+  margin-top: 40px;
+  background-color:blueviolet;
+  border: none;
+  border-radius: 40px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding-left: 50px;
+  cursor: pointer;
+  font-size: 30px;
+  margin-top: 15px;
+  margin-left: 25px;
+  box-shadow: 10px 10px 50px ;
+  
+  
+}
+
+.journey-btn:hover {
+  opacity: 0.9;
+}
+
+.live-container{
+  width: 800px;
+  height: 700px;
+  background-color:rgb(234, 237, 238);
+  margin-left: 350px;
+}

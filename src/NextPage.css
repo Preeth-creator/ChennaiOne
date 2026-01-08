@@ -1,0 +1,98 @@
+.nextpage-container {
+  padding: 20px;
+  background: #f5f5f5;
+  height: 100vh;
+}
+
+/* Search Box */
+.search-box {
+  display: flex;
+  background: white;
+  padding: 18px;
+  border-radius: 20px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  width: 50%;
+  margin: auto;
+  margin-top: 30px;
+}
+
+/* Icon Area */
+.icon-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-right: 15px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #1e88e5;
+  border-radius: 50%;
+}
+
+.line {
+  width: 3px;
+  height: 40px;
+  background: #888;
+  margin: 5px 0;
+}
+
+.arrow {
+  font-size: 20px;
+  color: #1e88e5;
+}
+
+/* Text Inputs */
+.text-area {
+  width: 100%;
+}
+
+.top-text {
+  font-size: 15px;
+  color: #333;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.bottom-input {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-bottom: 2px solid #1e88e5;
+  font-size: 16px;
+  outline: none;
+}
+
+.recent-list {
+  margin-top: 15px;
+  width: 50%;
+  margin-left: 370px;
+}
+
+.recent-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.recent-text {
+  flex: 1;
+  font-size: 14px;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  color: red;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  color: darkred;
+}
+
+
